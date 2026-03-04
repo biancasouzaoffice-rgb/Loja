@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nós que faz | Mini empadões artesanais</title>
+    <title>Pedido Online | Mini empadoes artesanais</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -16,8 +16,8 @@
     <header class="hero">
         <div class="hero-grid">
             <div class="hero-copy">
-                <p class="eyebrow">NÓS QUE FAZ</p>
-                <h1>Mini empadões artesanais com pedido direto no WhatsApp</h1>
+                <p class="eyebrow">PEDIDO ONLINE</p>
+                <h1>Mini empadoes artesanais com pedido direto no WhatsApp</h1>
                 <p class="hero-text">
                     Escolha os sabores, defina entrega ou retirada e envie seu pedido em segundos.
                     Tudo com total calculado automaticamente.
@@ -31,9 +31,8 @@
             </div>
 
             <div class="hero-card">
-                <img src="/static/logo.png" alt="Logo Nós que faz">
-                <h2>O sabor que encanta</h2>
-                <p>Mini empadões artesanais.</p>
+                <h2>Sabor artesanal</h2>
+                <p>Monte o pedido e envie em um clique.</p>
             </div>
         </div>
     </header>
@@ -93,7 +92,7 @@
                     </select>
 
                     <div id="entrega-wrap" class="hidden">
-                        <label for="bairro">Bairro (cálculo da entrega)</label>
+                        <label for="bairro">Bairro (calculo da entrega)</label>
                         <select id="bairro" name="bairro">
                             <option value="">Selecione o bairro</option>
                             {% for bairro, taxa in taxas.items() %}
@@ -103,13 +102,13 @@
                             {% endfor %}
                         </select>
 
-                        <label for="endereco">Endereço completo</label>
-                        <input id="endereco" type="text" name="endereco" placeholder="Rua, número, bairro, referência">
+                        <label for="endereco">Endereco completo</label>
+                        <input id="endereco" type="text" name="endereco" placeholder="Rua, numero, bairro, referencia">
                     </div>
                 </section>
 
                 <section class="form-block">
-                    <h3>4. Pagamento e horário</h3>
+                    <h3>4. Pagamento e horario</h3>
                     <label for="pagamento">Forma de pagamento</label>
                     <select id="pagamento" name="pagamento" required>
                         <option value="">Selecione</option>
@@ -128,13 +127,13 @@
                             <input id="data" type="date" name="data" required>
                         </div>
                         <div>
-                            <label for="horario">Horário</label>
+                            <label for="horario">Horario</label>
                             <input id="horario" type="time" name="horario" required>
                         </div>
                     </div>
 
-                    <label for="observacao">Observação (opcional)</label>
-                    <textarea id="observacao" name="observacao" rows="3" placeholder="Alguma observação para o pedido"></textarea>
+                    <label for="observacao">Observacao (opcional)</label>
+                    <textarea id="observacao" name="observacao" rows="3" placeholder="Alguma observacao para o pedido"></textarea>
                 </section>
 
                 <div class="checkout-box">
@@ -185,7 +184,7 @@
     </main>
 
     <footer class="footer">
-        Nós que faz - Mini empadões artesanais.
+        Pedido Online - Mini empadoes artesanais.
     </footer>
 
     <script>

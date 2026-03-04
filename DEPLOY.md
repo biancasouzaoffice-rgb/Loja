@@ -3,7 +3,7 @@
 ## Render
 1. Acesse https://render.com e clique em `New +` -> `Blueprint`.
 2. Conecte o repositorio.
-3. Confirme o servico `nosquefaz` detectado pelo arquivo `render.yaml`.
+3. Confirme o servico `site-pedidos` detectado pelo arquivo `render.yaml`.
 4. Clique em `Apply`.
 5. Ao finalizar o build, abra a URL gerada (`https://...onrender.com`).
 

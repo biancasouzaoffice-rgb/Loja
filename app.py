@@ -1,4 +1,4 @@
-from nosquefaz.app import app
+from webapp.app import app
 
 
 if __name__ == "__main__":

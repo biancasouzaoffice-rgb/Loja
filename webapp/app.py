@@ -4,15 +4,15 @@ import urllib.parse
 app = Flask(__name__)
 
 WHATSAPP_NUMERO = "5537998122880"
-LINK_ENTRADA = "/nosquefaz"
+LINK_ENTRADA = "/pedido-online"
 
 SABORES = [
     {"id": "carne_sol_creme_alho", "nome": "Carne de sol com creme de alho", "preco": 18.0},
-    {"id": "carne_sol_requeijao", "nome": "Carne de sol com requeijão", "preco": 18.0},
+    {"id": "carne_sol_requeijao", "nome": "Carne de sol com requeijao", "preco": 18.0},
     {"id": "fraldinha", "nome": "Fraldinha", "preco": 15.0},
     {"id": "lombo_abacaxi", "nome": "Lombo com abacaxi", "preco": 15.0},
     {"id": "frango_bacon", "nome": "Frango com bacon", "preco": 15.0},
-    {"id": "frango_requeijao", "nome": "Frango com requeijão", "preco": 15.0},
+    {"id": "frango_requeijao", "nome": "Frango com requeijao", "preco": 15.0},
 ]
 
 TAXAS_ENTREGA = {
@@ -76,7 +76,7 @@ def processar_pedido():
         itens.append(f"- {sabor['nome']} x{qtd} = R$ {formato_brl(valor_item)}")
 
     if not itens:
-        return render_inicio("Selecione pelo menos 1 mini empadão.")
+        return render_inicio("Selecione pelo menos 1 mini empadao.")
 
     if tipo not in {"Entrega", "Retirada"}:
         return render_inicio("Selecione entrega ou retirada.")
@@ -85,31 +85,31 @@ def processar_pedido():
         return render_inicio("Selecione o bairro para calcular a entrega.")
 
     if tipo == "Entrega" and not endereco:
-        return render_inicio("Informe o endereço para entrega.")
+        return render_inicio("Informe o endereco para entrega.")
 
     taxa_entrega = TAXAS_ENTREGA.get(bairro, 0.0) if tipo == "Entrega" else 0.0
     total_geral = subtotal + taxa_entrega
 
     mensagem = [
-        "*Pedido - Nós que faz*",
+        "*Pedido - Site de Pedidos*",
         "",
         f"*Cliente:* {nome}",
         f"*Data:* {data}",
-        f"*Horário:* {horario}",
+        f"*Horario:* {horario}",
         f"*Tipo:* {tipo}",
         f"*Pagamento:* {pagamento}",
     ]
 
     if pagamento.lower() == "dinheiro":
-        mensagem.append(f"*Troco para:* R$ {troco_para or 'Não informado'}")
+        mensagem.append(f"*Troco para:* R$ {troco_para or 'Nao informado'}")
 
     if tipo == "Entrega":
         mensagem.append(f"*Bairro:* {bairro}")
-        mensagem.append(f"*Endereço:* {endereco}")
+        mensagem.append(f"*Endereco:* {endereco}")
         mensagem.append(f"*Taxa de entrega:* R$ {formato_brl(taxa_entrega)}")
 
     if observacao:
-        mensagem.append(f"*Observação:* {observacao}")
+        mensagem.append(f"*Observacao:* {observacao}")
 
     mensagem.extend(
         [
@@ -141,7 +141,7 @@ def raiz():
     return redirect(LINK_ENTRADA)
 
 
-@app.route("/nosquefaz", methods=["GET", "POST"])
+@app.route("/pedido-online", methods=["GET", "POST"])
 @app.route("/entrada", methods=["GET", "POST"])
 @app.route("/pedido", methods=["GET", "POST"])
 def entrada():
