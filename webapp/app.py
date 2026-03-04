@@ -141,6 +141,11 @@ def raiz():
     return redirect(LINK_ENTRADA)
 
 
+@app.route("/health", methods=["GET"])
+def health():
+    return {"ok": True, "service": "site-pedidos"}, 200
+
+
 @app.route("/pedido-online", methods=["GET", "POST"])
 @app.route("/entrada", methods=["GET", "POST"])
 @app.route("/pedido", methods=["GET", "POST"])
